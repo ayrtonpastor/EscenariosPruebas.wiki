@@ -6,7 +6,7 @@
 **E2E Tests**
 - [Funcionalidades vistas](Funcionalidades-detalladas-vistas-en-las-pruebas-E2E)
 - [Escenarios de prueba E2E](Escenarios-de-prueba-E2E)
-- [Pros y Contras de las herramientas Kraken y Playwright](Pros-y-Contras-herramientas-Kraken-y-Playwright)
+- [Pros y Contras de las herramienta Playwright](Pros-y-Contras-herramienta-Playwright)
 
 **Visual Regresión Testing**
 - [Funcionalidades vistas](Funcionalidades-detalladas-vistas-en-las-pruebas-de-Regresion)
